@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidad – Inazuma Draft</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Roboto, sans-serif;
+        max-width: 900px;
+        margin: 40px auto;
+        background-color: #f7f9fb;
+        color: #222;
+        padding: 20px;
+        line-height: 1.6;
+    }
+    h1, h2 {
+        color: #1e3a8a;
+    }
+    p, li {
+        margin-bottom: 12px;
+    }
+    footer {
+        margin-top: 40px;
+        font-size: 14px;
+        color: #555;
+        border-top: 1px solid #ccc;
+        padding-top: 10px;
+        text-align: center;
+    }
+</style>
+</head>
+<body>
+
+<h1>Política de Privacidad – Inazuma Draft</h1>
+<p><strong>Última actualización:</strong> 16 de octubre de 2025</p>
+
+<h2>1. Identificación del responsable</h2>
+<p>
+La aplicación <strong>Inazuma Draft</strong>, desarrollada por <strong>camproo22</strong>, se ofrece de forma gratuita y sin ánimo de lucro, 
+con el único propósito de entretenimiento y disfrute de la comunidad de fans de <em>Inazuma Eleven</em>.
+</p>
+<p>Para cualquier consulta o solicitud relacionada con la privacidad, puedes contactar a través del correo electrónico:<br>
+📧 <a href="mailto:camproo22.dev@gmail.com">camproo22.dev@gmail.com</a></p>
+
+<h2>2. Información que recopila la aplicación</h2>
+<p>
+La aplicación <strong>no recopila, almacena ni comparte datos personales</strong> de los usuarios.
+</p>
+<ul>
+    <li>No se solicitan nombres, direcciones, correos electrónicos ni contraseñas.</li>
+    <li>No se realiza ningún registro o inicio de sesión.</li>
+    <li>No se accede a contactos, cámara, micrófono, ubicación ni archivos del dispositivo.</li>
+    <li>No se usan cookies ni tecnologías similares.</li>
+</ul>
+<p>
+En caso de que en futuras versiones se habiliten funciones de conexión en línea 
+(por ejemplo, compartir equipos o clasificaciones), se notificará previamente al usuario 
+y se actualizará esta política.
+</p>
+
+<h2>3. Permisos de la aplicación</h2>
+<p>
+La app únicamente utiliza los permisos mínimos necesarios para su funcionamiento interno 
+(como almacenamiento temporal de datos en memoria del dispositivo). 
+No se accede a ningún permiso sensible del sistema operativo Android.
+</p>
+
+<h2>4. Publicidad y analítica</h2>
+<p>
+Actualmente <strong>Inazuma Draft no incluye publicidad ni herramientas de análisis</strong> 
+(como Google Analytics o Firebase). 
+Si en el futuro se añadieran, se informará al usuario y se solicitará consentimiento expreso 
+antes de cualquier uso de datos anónimos o estadísticos.
+</p>
+
+<h2>5. Conservación de datos</h2>
+<p>
+Al no recopilar información personal, la aplicación no conserva ningún tipo de dato del usuario.
+Todo el progreso o configuración se almacena únicamente de forma local en el dispositivo 
+y se elimina al desinstalar la aplicación.
+</p>
+
+<h2>6. Derechos del usuario</h2>
+<p>
+Dado que no se recopilan datos personales, no existe tratamiento sujeto al RGPD.  
+Sin embargo, cualquier usuario puede solicitar información adicional sobre la privacidad del proyecto 
+contactando con el desarrollador en el correo indicado.
+</p>
+
+<h2>7. Enlaces a terceros</h2>
+<p>
+La app no contiene enlaces externos ni contenidos de terceros que impliquen transmisión de datos.
+</p>
+
+<h2>8. Cambios en esta Política</h2>
+<p>
+El desarrollador podrá actualizar esta Política de Privacidad ocasionalmente.  
+Cualquier cambio significativo será comunicado mediante una actualización de la aplicación 
+y la fecha de revisión se indicará al inicio del documento.
+</p>
+
+<h2>9. Aceptación</h2>
+<p>
+El uso de la aplicación implica la aceptación de esta Política de Privacidad.  
+Si el usuario no está de acuerdo con alguno de los términos expuestos, debe abstenerse de utilizar la aplicación.
+</p>
+
+<footer>
+    © 2025 Inazuma Draft · Desarrollado por camproo22 · Hecho por fans para la comunidad
+</footer>
+
+</body>
+</html>
